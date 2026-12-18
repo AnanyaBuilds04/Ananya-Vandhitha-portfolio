@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ananya Vandhitha — Artificial Intelligence and Data Science undergraduate, project builder and aspiring technology professional.">
+  <meta name="author" content="Ananya Vandhitha">
+  <meta name="robots" content="index, follow">
+  <title>Ananya Vandhitha | AI & Data Science</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #536078;
+      --line: #dce3ee;
+      --accent: #4f46e5;
+      --accent-dark: #3730a3;
+      --paper: #ffffff;
+      --soft: #f5f7fc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 42px 18px;
+      color: var(--ink);
+      background: linear-gradient(130deg, #dbeafe 0%, #ede9fe 48%, #fce7f3 100%);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--paper);
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 22px 70px rgba(31, 41, 55, .14);
+    }
+    header {
+      padding: 48px 58px 36px;
+      background: linear-gradient(115deg, #f8faff 0%, #f5f3ff 58%, #fff7fb 100%);
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0;
+      color: #111827;
+      font-size: clamp(2.15rem, 5vw, 3.2rem);
+      line-height: 1.08;
+      letter-spacing: -1.5px;
+    }
+    .headline {
+      margin: 13px 0 18px;
+      color: var(--accent-dark);
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: .1px;
+    }
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: .92rem;
+    }
+    a { color: var(--accent-dark); text-decoration: none; overflow-wrap: anywhere; }
+    a:hover { text-decoration: underline; }
+    main { padding: 12px 58px 48px; }
+    section { padding: 23px 0 4px; }
+    h2 {
+      margin: 0 0 13px;
+      padding-bottom: 8px;
+      color: #202b45;
+      border-bottom: 2px solid #e7eaf3;
+      font-size: 1.02rem;
+      text-transform: uppercase;
+      letter-spacing: 1.35px;
+    }
+    p { margin: 0 0 10px; }
+    .summary { color: #344158; }
+    .item { margin: 0 0 17px; }
+    .item:last-child { margin-bottom: 5px; }
+    .item-title {
+      margin: 0;
+      color: #182238;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .meta {
+      margin: 2px 0 7px;
+      color: var(--muted);
+      font-size: .91rem;
+    }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    li { margin: 3px 0; padding-left: 2px; }
+    .skills p { margin: 0 0 8px; }
+    .skills strong { color: #202b45; }
+    .note {
+      margin-top: 16px;
+      padding: 12px 14px;
+      border-left: 3px solid #818cf8;
+      background: var(--soft);
+      color: var(--muted);
+      font-size: .88rem;
+    }
+    .actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      padding: 0 58px 28px;
+    }
+    .button {
+      display: inline-block;
+      padding: 10px 15px;
+      border: 1px solid #c7d2fe;
+      border-radius: 9px;
+      color: #3730a3;
+      background: #eef2ff;
+      font-size: .9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .button.primary { color: white; background: #4338ca; border-color: #4338ca; }
+    footer {
+      padding: 17px 58px;
+      border-top: 1px solid var(--line);
+      color: #69758a;
+      font-size: .82rem;
+      text-align: center;
+    }
+    @media (max-width: 640px) {
+      body { padding: 0; background: #f4f5fb; }
+      .page { border-radius: 0; }
+      header { padding: 34px 24px 27px; }
+      main { padding: 8px 24px 34px; }
+      .actions { padding: 0 24px 24px; flex-wrap: wrap; }
+      footer { padding: 16px 24px; }
+    }
+    @media print {
+      @page { size: A4; margin: 14mm 15mm; }
+      body { padding: 0; background: #fff; color: #111; font-size: 10pt; }
+      .page { max-width: none; border: 0; border-radius: 0; box-shadow: none; }
+      header { padding: 0 0 16px; background: #fff; }
+      main { padding: 0; }
+      section { padding: 14px 0 1px; break-inside: avoid; }
+      h2 { color: #111; }
+      a { color: #111; text-decoration: none; }
+      .actions, footer { display: none; }
+      .note { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="page">
+    <header>
+      <h1>Ananya Vandhitha</h1>
+      <p class="headline">B.E. Artificial Intelligence and Data Science | Student Developer</p>
+      <p class="summary">Artificial Intelligence and Data Science undergraduate at BGS College of Engineering and Technology, Bengaluru. Interested in applying programming, data-driven methods and practical engineering to build useful technology solutions.</p>
+      <div class="contact" aria-label="Professional contact links">
+        <span>Bengaluru, Karnataka, India</span>
+        <a href="https://www.linkedin.com/in/ananya-vandhitha-a83685298" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <!-- Add a professional email address here after confirming it. -->
+      </div>
+    </header>
+
+    <main>
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <div class="item">
+          <p class="item-title">B.E. in Artificial Intelligence and Data Science</p>
+          <p class="meta">BGS College of Engineering and Technology, Bengaluru | Visvesvaraya Technological University (VTU) | 2025–2029 (expected)</p>
+          <ul>
+            <li>First-year CGPA: 9.55</li>
+            <li>Certificate of Merit for securing Second Place in VTU examinations, academic year 2025–2026.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <p class="item-title">Pre-University Course (PUC)</p>
+          <p class="meta">2025 | 92.56%</p>
+        </div>
+        <div class="item">
+          <p class="item-title">Secondary School (Class X)</p>
+          <p class="meta">2023 | 92.42%</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="projects">
+        <h2 id="projects">Selected Projects</h2>
+        <div class="item">
+          <p class="item-title">FINtelligent — AI-Assisted Financial Inclusion</p>
+          <p class="meta">AI and Research | Project development</p>
+          <ul>
+            <li>Contributing to a concept focused on improving access to financial information and support.</li>
+            <li>Exploring NLP-based fraud detection and eligibility support for welfare schemes.</li>
+            <li>Research focus includes financial literacy, responsible AI and inclusive access to financial services.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <p class="item-title">AI-Based Solar-Powered Reverse Osmosis Water Treatment and Quality Prediction System</p>
+          <p class="meta">Academic engineering project | IoT, water quality monitoring</p>
+          <ul>
+            <li>Working on a solar-powered water treatment concept for offshore and onshore applications.</li>
+            <li>Project design includes monitoring pH, turbidity, total dissolved solids (TDS) and temperature using sensors.</li>
+            <li>Contributing to a web dashboard concept for displaying water-quality readings and supporting quality prediction.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <p class="item-title">PRERANA — Opportunity OS</p>
+          <p class="meta">Student project | Workflow and opportunity discovery</p>
+          <ul>
+            <li>Worked on a concept that organizes opportunities and guides users through a structured workflow.</li>
+            <li>Contributed to project presentation and explanation of the application workflow and technology stack.</li>
+          </ul>
+        </div>
+        <div class="item">
+          <p class="item-title">Semiconductor Chip Defect Detection — Concept Exploration</p>
+          <p class="meta">Embedded systems / semiconductor problem exploration</p>
+          <ul>
+            <li>Exploring a practical approach to identifying semiconductor chip defects, with attention to feasibility and embedded-system constraints.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="publication">
+        <h2 id="publication">Publication</h2>
+        <div class="item">
+          <p class="item-title">“Visual Analytics and Knowledge Dashboards”</p>
+          <p class="meta">Book chapter accepted | Volume 6B, 2026</p>
+          <p>Co-authored with Amogha D Ankola and Dr. Parvathi C. The chapter includes work involving a manufacturing dashboard and the water-quality monitoring project.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="skills">
+        <h2 id="skills">Technical Skills</h2>
+        <div class="skills">
+          <p><strong>Programming:</strong> Python, C, Java</p>
+          <p><strong>Data and AI:</strong> NumPy, pandas, introductory data analysis, NLP concepts, AI/ML concepts</p>
+          <p><strong>Web and Development:</strong> HTML, CSS, JavaScript fundamentals, React, Node.js, Git, GitHub</p>
+          <p><strong>Core Computer Science:</strong> Data Structures and Algorithms, Operating Systems, Database and computer organization fundamentals</p>
+          <p><strong>Hardware and IoT:</strong> ESP32-based sensor integration concepts, water-quality sensing, embedded systems fundamentals</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="interests">
+        <h2 id="interests">Areas of Interest</h2>
+        <p>Applied Artificial Intelligence, Data Science, Natural Language Processing, IoT, embedded systems, semiconductor technology and technology for social impact.</p>
+      </section>
+
+      <div class="note">
+        Profile draft assembled from information available in the current conversation. Confirm project status, exact contribution, publication details, certifications, contact information and repository links before sharing publicly. Add only skills and achievements that can be substantiated.
+      </div>
+    </main>
+
+    <div class="actions" aria-label="Resume actions">
+      <a class="button" href="https://www.linkedin.com/in/ananya-vandhitha-a83685298" target="_blank" rel="noopener noreferrer">View LinkedIn</a>
+      <button class="button primary" type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+    <footer>© <span id="year">2026</span> Ananya Vandhitha</footer>
+  </article>
+</body>
+</html>
